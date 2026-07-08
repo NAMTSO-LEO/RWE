@@ -1,0 +1,288 @@
+下面是针对 Amgen Senior RWD Analyst/Programmer Assessment 最可能出现的 25 个模拟问题。这些问题围绕岗位要求：SAS/SQL、claims/EHR、cohort building、longitudinal event history、survival/regression、OMOP、data quality、observational methods，以及你简历里的 RWE + clinical trial 双背景。岗位重点是把 raw claims/EHR feeds 转成 patient cohorts、longitudinal event histories 和 analysis-ready datasets，并支持 safety、effectiveness、HEOR 研究。  你的简历也正好强调 claims/EHR/registry、OMOP/OHDSI、SAS/SQL、survival analysis、PSM/IPTW、clinical trial programming。 
+
+25 Mock Assessment / Interview Questions
+
+A. Background / Fit
+
+1. Please summarize your experience with real-world data and clinical trial programming. How does your background fit this Senior RWD Analyst/Programmer role?
+
+2. What percentage of your experience is in RWE versus clinical trial programming? How do the two areas complement each other?
+
+3. Tell us about one RWE project where you transformed raw healthcare data into an analysis-ready cohort.
+
+4. What types of real-world data have you worked with? Claims, EHR, EMR, registry, lab data, administrative data? Please give examples.
+
+5. You have not worked directly with MarketScan, Optum, or Medicare. How would your Canadian claims/EHR experience transfer to U.S. claims databases?
+
+⸻
+
+B. Cohort Design / RWD Programming
+
+6. How do you define an index date in an observational cohort study? Give an example.
+
+7. How do you define lookback windows and follow-up windows in claims or EHR data?
+
+8. What is a new-user design, and why is it useful in RWE studies?
+
+9. What is an active-comparator design, and how does it help reduce bias?
+
+10. How would you build a longitudinal event history from raw claims or EHR data?
+
+11. How do you identify treatment patterns, such as treatment initiation, discontinuation, switching, and persistence?
+
+12. How would you create an attrition table for an RWE cohort?
+
+⸻
+
+C. Statistical Methods / Epidemiology
+
+13. What statistical methods have you used in RWE studies?
+
+14. Explain how you would use Kaplan-Meier analysis in an RWE study.
+
+15. Explain how you would use a Cox proportional hazards model in observational research.
+
+16. What is propensity-score matching, and when would you use it?
+
+17. What is IPTW, and how do you assess covariate balance after weighting?
+
+18. What is confounding by indication, and how would you address it?
+
+19. What is immortal time bias, and how would you prevent it in cohort construction?
+
+20. What sensitivity analyses would you consider in an RWE study?
+
+⸻
+
+D. SAS / SQL / Data Quality
+
+21. Describe your SAS programming experience for RWD or clinical trial datasets. Which procedures have you used?
+
+22. Describe your SQL experience. How have you used SQL for cohort construction or data extraction?
+
+23. How do you check data quality in claims or EHR data?
+
+24. What outlier checks would you perform before releasing an analysis-ready dataset?
+
+25. How do you validate your programming outputs and ensure they are reproducible, traceable, and audit-ready?
+
+⸻
+
+建议你重点准备这 5 个高频核心题：
+
+Q1, Q3, Q5, Q16, Q19.
+
+这几个最容易区分候选人水平，也最能展示你的 RWE + RCT + MD/PhD clinical judgment。
+
+**以下是针对 Amgen Senior RWD Analyst/Programmer 的 5 个核心高频题的优化答案**（Principal 级别水准，突出你的 MD/PhD + 临床 + RWE + RCT 双背景）。
+
+---
+
+### **Q1. Please summarize your experience with real-world data and clinical trial programming. How does your background fit this Senior RWD Analyst/Programmer role?**
+
+**推荐回答：**
+
+我有超过6年的肿瘤学临床试验编程和真实世界证据（RWE）生成经验，同时拥有近10年的神经外科与神经肿瘤临床背景（MD/PhD）。
+
+在临床试验方面，我负责构建和验证符合CDISC标准的SDTM/ADaM数据集，生成包括PFS、OS、DOR的生存分析TLFs，并确保输出可追溯、合规且提交就绪。
+在RWE方面，我处理过EHR、claims和registry数据，支持治疗模式分析、生存结局、比较有效性以及外部对照臂研究。我熟悉使用SAS进行纵向事件历史构建、
+队列定义和因果推断方法（如IPTW/PSM）。
+
+我的临床背景让我在处理真实世界数据时，不仅关注变量和统计输出，还能理解患者旅程、疾病进展、治疗切换、失访原因以及分析结果的临床合理性。
+这一点对将原始claims/EHR数据转化为高质量、分析就绪的队列和纵向数据集尤为重要。
+
+我认为这个Senior RWD Analyst/Programmer角色非常匹配我的背景——它需要既能处理大规模真实世界数据的技术能力，又需要对肿瘤学终点和患者临床轨迹有深刻理解，
+而这两者正是我的核心优势。
+
+---
+
+### **Q3. Tell us about one RWE project where you transformed raw healthcare data into an analysis-ready cohort.**
+
+**推荐回答：**
+
+在一个肿瘤学RWE项目中，我负责将多家机构的EHR和registry原始数据转化为分析就绪的队列，用于评估特定治疗方案的真实世界生存结局。
+
+我首先根据SAP和临床定义明确index date（首次治疗开始日期）和纳入/排除标准。然后通过SQL和SAS从原始数据中提取患者人口学、诊断、治疗、实验室和结局信息，
+构建纵向事件历史，包括治疗启动、切换、停药和死亡事件。
+
+在数据清洗阶段，我处理了缺失日期、部分日期插补、重复记录和不一致的编码问题。接着我应用new-user design和active-comparator design来减少混杂，
+并使用IPTW进行因果推断。
+
+最终输出了包含清晰患者流程图（attrition table）、基线特征表、治疗模式总结和生存分析的分析就绪数据集。该数据集被用于HEOR和安全信号探索研究，
+并得到了跨职能团队的认可。
+
+这个项目让我深刻体会到，从原始数据到分析就绪队列的过程中，临床判断与编程严谨性同样重要。
+
+---
+
+### **Q5. You have not worked directly with MarketScan, Optum, or Medicare. How would your Canadian claims/EHR experience 
+transfer to U.S. claims databases?**
+
+**推荐回答：**
+
+虽然我主要使用加拿大安大略省的claims和EHR数据，但这些经验与美国claims数据库（如MarketScan、Optum、Medicare）在核心方法论上是高度可迁移的。
+
+首先，队列构建的核心逻辑是相通的：index date定义、lookback窗口（用于基线特征和排除标准）、follow-up窗口、new-user design、
+treatment episode构建、persistence和discontinuation的定义，这些方法在不同国家的claims数据中是标准且可复用的。
+
+其次，我熟悉处理大型纵向数据集中的常见挑战，例如部分日期、缺失数据、重复记录、编码不一致（ICD-9/10、CPT、NDC/HCPCS），
+以及如何构建纵向事件历史。这些技能是通用的。
+
+不同之处在于美国的数据库通常有更详细的索赔编码、处方数据和更长的随访时间。我会通过快速学习具体的编码系统、数据字典和常见的数据质量问题来适应。
+同时，我的临床背景（MD/PhD + 肿瘤临床经验）能帮助我更好地理解不同数据库中疾病定义和治疗模式的临床含义，从而更快地构建有意义的队列。
+
+我有信心在短时间内掌握美国claims数据库的结构，并应用我已有的方法论经验产出高质量结果。
+
+---
+
+### **Q16. What is propensity-score matching, and when would you use it?**
+
+**推荐回答：**
+
+Propensity Score Matching（PSM）是一种用于减少混杂偏倚的因果推断方法。它通过估计每个患者接受某种治疗的概率（propensity score），
+然后将治疗组和对照组中得分相近的患者进行匹配，从而在观察性数据中模拟随机化试验的平衡。
+
+我会在以下情况使用PSM：
+- 当暴露组和对照组的基线特征存在明显不平衡时；
+- 当样本量适中，希望得到一个更直观、可解释的匹配队列时；
+- 当研究重点是估计平均处理效应于治疗组（ATT）时。
+
+在实际项目中，我会先用logistic回归或机器学习方法估计propensity score，然后使用1:1或1:n最近邻匹配（可带卡尺限制），
+并在匹配后使用标准化均值差（SMD）评估协变量平衡。如果平衡不理想，我会考虑trimming或转向IPTW。
+
+PSM的优点是结果直观，易于与临床团队沟通；缺点是会损失部分样本，且对未测量混杂因素仍敏感。因此我通常会结合敏感性分析一起使用。
+
+---
+
+### **Q19. What is immortal time bias, and how would you prevent it in cohort construction?**
+
+**推荐回答：**
+
+Immortal time bias（不死时间偏倚）是观察性研究中常见的偏倚，指在定义暴露组时，将从队列入组到实际开始暴露之间的这段时间错误地归为“暴露时间”，
+而这段时间内患者实际上并未暴露，却被人为地给予了“永生”的优势，导致低估暴露的风险。
+
+在RWE队列构建中，我主要通过以下方式预防：
+1. **采用new-user design**：只纳入在index date（通常是首次治疗开始日期）真正开始暴露的患者，避免将既往已暴露的患者纳入。
+2. **正确定义index date和exposure窗口**：确保exposure的开始时间与index date严格对齐，避免把入组后才开始治疗的患者错误分类。
+3. **使用time-varying exposure或 landmark analysis**：当暴露时间不确定时，采用landmark方法或将暴露作为时间依赖协变量处理。
+4. **在队列构建阶段就进行清晰的attrition记录**：明确展示患者是如何被分类到暴露组或对照组的，确保逻辑透明可审计。
+
+我的临床背景让我能更好地识别哪些场景容易产生immortal time bias（例如肿瘤患者从诊断到开始治疗存在等待期），并在编程时提前规避。
+
+---
+
+需要我继续把其他20个问题也写出优化答案吗？还是先重点打磨这5个（比如再做更简短的口语版或加上具体项目例子）？
+
+**继续提供优化答案**（保持 Principal 级别水准，突出临床判断 + 编程严谨性）：
+
+---
+
+### **Q6. How do you define an index date in an observational cohort study? Give an example.**
+
+**推荐回答：**
+
+Index date 是观察性研究中患者进入队列的参考时间点，通常定义为**首次符合暴露定义的事件发生日期**。
+
+例如，在一个评估新型抗肿瘤药物真实世界疗效的研究中，我会将**首次处方该药物（或首次给药日期）**定义为 index date。这样可以确保所有患者在 index date 时具有相似的“新发暴露”状态，便于后续计算 lookback 窗口（基线特征）和 follow-up 窗口（结局观察）。
+
+在编程实现时，我会从 claims 或 EHR 数据中提取最早的符合条件的药物记录或治疗记录，作为每个患者的 index date，并据此构建 attrition table。
+
+---
+
+### **Q7. How do you define lookback windows and follow-up windows in claims or EHR data?**
+
+**推荐回答：**
+
+**Lookback window**（回溯窗口）通常用于收集基线特征和排除标准。我一般会设置 index date 前 6 个月或 12 个月作为 lookback 窗口，
+用于确认患者是否有既往相关诊断、治疗或排除条件。
+
+**Follow-up window**（随访窗口）用于观察结局。我会根据研究问题和数据可用性定义，例如 index date 后 12 个月、24 个月，
+或直到数据截止日期、死亡或研究结束。
+
+在肿瘤学 RWE 项目中，我常根据临床实际调整窗口，例如对晚期肿瘤患者可能使用较短的 follow-up 窗口，而对辅助治疗则使用更长的窗口。
+同时我会在 SAP 中明确规定窗口的具体定义和处理规则（如右删失）。
+
+---
+
+### **Q8. What is a new-user design, and why is it useful in RWE studies?**
+
+**推荐回答：**
+
+New-user design（新用药者设计）是指只纳入在 index date **首次开始**某种治疗的患者，而不纳入已经在使用该治疗的患者。
+
+它的主要优势是：
+- 减少 **prevalent user bias**（现用药者偏倚）
+- 避免 **immortal time bias**
+- 使暴露组和对照组在“开始治疗”这个时间点上更具可比性
+- 更接近随机对照试验的逻辑，便于因果推断
+
+在我的 RWE 项目中，我几乎总是优先使用 new-user design，尤其是在评估治疗有效性或安全性时。
+
+---
+
+### **Q9. What is an active-comparator design, and how does it help reduce bias?**
+
+**推荐回答：**
+
+Active-comparator design 是将研究药物与另一种**已在临床使用的药物**进行比较，而不是与“未治疗”或“安慰剂”比较。
+
+它的主要好处是：
+- 减少 **confounding by indication**（指征混杂），因为两组患者都有治疗指征，基线特征更接近
+- 降低选择偏倚（ healthier user bias 或 sicker patient bias）
+- 结果更具临床相关性和可解释性
+
+在肿瘤学 RWE 中，我经常使用 active-comparator design，例如比较两种不同 PD-1 抑制剂，或靶向治疗 vs 化疗的真实世界结局。
+
+---
+
+### **Q10. How would you build a longitudinal event history from raw claims or EHR data?**
+
+**推荐回答：**
+
+构建纵向事件历史的核心是把分散的原始记录按患者和时间顺序整理成清晰的事件序列。
+
+我的做法是：
+1. 从 claims/EHR 中提取所有相关事件（诊断、药物、手术、实验室检查、住院、出院等）。
+2. 按患者 ID 和事件日期排序。
+3. 定义事件类型和 episode（例如治疗 episode、住院 episode）。
+4. 处理重叠、间断和切换（treatment switching）。
+5. 生成时间依赖变量（如 cumulative exposure、time since last treatment）。
+6. 输出为 analysis-ready 的 longitudinal dataset（通常是 long format）。
+
+这个过程我通常用 SAS 的 `PROC SQL` + `DATA step` 或 `retain` 语句结合完成，并通过 subject-level listing 进行验证。
+
+---
+
+### **Q11. How do you identify treatment patterns, such as treatment initiation, discontinuation, switching, and persistence?**
+
+**推荐回答：**
+
+我通常按照以下逻辑定义：
+- **Initiation**：在 index date 首次出现目标药物记录。
+- **Discontinuation**：在最后一次处方/给药后超过预设的 gap（例如 60 天或 90 天）没有继续使用。
+- **Switching**：停止当前治疗后，在一定窗口内开始另一种不同机制的治疗。
+- **Persistence**：从 initiation 到 discontinuation 的连续使用时长。
+
+在肿瘤学研究中，我还会特别关注 **treatment holiday**、dose modification 和 **subsequent therapy**（后续治疗线）。
+这些定义必须在 SAP 中明确，并在编程时通过 flag 变量清晰记录。
+
+---
+
+### **Q12. How would you create an attrition table for an RWE cohort?**
+
+**推荐回答：**
+
+Attrition table（患者流程图）是展示队列构建过程透明度的重要工具。
+
+我通常分步骤记录：
+1. 初始符合基本纳入条件的患者数
+2. 排除不符合 index date 定义的患者
+3. 排除 lookback 窗口内有排除条件的患者
+4. 排除随访时间不足的患者
+5. 最终分析队列人数（按治疗组分层）
+
+每个步骤我都会记录人数和百分比，并在输出中附上清晰的理由说明。这不仅满足合规要求，也便于临床和 HEOR 团队理解队列是如何形成的。
+
+---
+
+需要我继续写 **C 部分（Q13-Q20）** 还是 **D 部分（Q21-Q25）**？或者你想先针对某几个问题再细化（比如加更具体的 SAS 代码思路或项目例子）？
